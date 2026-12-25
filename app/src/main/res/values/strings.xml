@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Artefak 3D</string>
+    <string name="tab_explore_3d">Eksplorasi 3D</string>
+    <string name="tab_analysis">Analisa Artefak</string>
+    <string name="tab_workflow">Workflow AI</string>
+    <string name="artifact_title">Ikan Batu Ukir Berlubang</string>
+    <string name="artifact_subtitle">Serpentin / Soapstone • Tradisi X-Ray Skulptural</string>
+    <string name="action_upload_image">Upload Gambar</string>
+    <string name="action_default_artifact">Ikan Batu</string>
+    <string name="action_reset_camera">Reset Kamera</string>
+    <string name="action_toggle_spin">Putar Otomatis</string>
+    <string name="action_toggle_hotspots">Pin Anotasi</string>
+    <string name="action_toggle_reference">Foto Referensi</string>
+    <string name="action_export_obj">Ekspor Mesh .OBJ</string>
+    <string name="action_copy_prompt">Salin Prompt</string>
+    <string name="cd_upload_image">Unggah gambar lain dari galeri untuk diubah menjadi 3D secara offline</string>
+    <string name="cd_restore_default">Kembali ke model default patung ikan batu ukir</string>
+    <string name="cd_reference_photo">Foto referensi objek yang sedang dijelajahi dalam 3D</string>
+    <string name="cd_reset_camera">Kembalikan posisi kamera 3D ke sudut awal</string>
+    <string name="cd_auto_rotate">Aktifkan atau matikan rotasi meja putar 3D otomatis</string>
+    <string name="cd_toggle_hotspots">Tampilkan atau sembunyikan titik anotasi 3D</string>
+    <string name="cd_toggle_reference">Tampilkan atau sembunyikan perbandingan foto asli</string>
+    <string name="cd_close_sheet">Tutup panel detail</string>
+    <string name="cd_copy_prompt">Salin prompt AI ke papan klip</string>
+    <string name="cd_share_obj">Bagikan file model 3D berformat OBJ</string>
+</resources>
